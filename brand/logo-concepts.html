@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Oonra — Logo Concepts</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Inter', sans-serif; background: #FAF8F5; color: #1A1A1A; }
+
+    .header {
+      text-align: center;
+      padding: 80px 20px 60px;
+    }
+    .header .label {
+      font-size: 12px; font-weight: 600; letter-spacing: 0.12em;
+      text-transform: uppercase; color: #F97316;
+    }
+    .header h1 {
+      font-size: 36px; font-weight: 700; margin-top: 12px; letter-spacing: -0.02em;
+    }
+    .header p {
+      font-size: 15px; color: #8a8580; margin-top: 8px;
+      max-width: 480px; margin-left: auto; margin-right: auto; line-height: 1.6;
+    }
+
+    .concept {
+      max-width: 960px;
+      margin: 0 auto 80px;
+      padding: 0 40px;
+    }
+    .concept-label {
+      font-size: 12px; font-weight: 600; color: #F97316;
+      text-transform: uppercase; letter-spacing: 0.1em;
+    }
+    .concept-name {
+      font-size: 24px; font-weight: 700; margin-top: 4px; letter-spacing: -0.01em;
+    }
+    .concept-desc {
+      font-size: 14px; color: #6b6560; line-height: 1.7; margin-top: 8px;
+      max-width: 600px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      margin-top: 28px;
+    }
+
+    .card {
+      background: #ffffff;
+      border: 1px solid #e5e2dd;
+      border-radius: 16px;
+      overflow: hidden;
+    }
+    .card.dark { background: #1A1A1A; border-color: #333; }
+    .card.full { grid-column: 1 / -1; }
+
+    .icon-display {
+      padding: 56px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .wordmark-display {
+      padding: 36px 48px;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+    .wordmark-text {
+      font-size: 30px;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+    }
+    .wordmark-text.light { color: #1A1A1A; }
+    .wordmark-text.on-dark { color: #ffffff; }
+
+    .sizes-display {
+      padding: 32px 48px;
+      display: flex;
+      align-items: flex-end;
+      gap: 40px;
+    }
+    .size-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+    .size-label {
+      font-size: 11px;
+      color: #8a8580;
+      font-weight: 500;
+    }
+
+    .divider {
+      max-width: 960px;
+      margin: 0 auto 80px;
+      padding: 0 40px;
+    }
+    .divider hr {
+      border: none;
+      border-top: 1px solid #e5e2dd;
+    }
+
+    .palette-section {
+      max-width: 960px;
+      margin: 0 auto 80px;
+      padding: 0 40px;
+    }
+    .palette-section h3 {
+      font-size: 12px; font-weight: 600; letter-spacing: 0.1em;
+      text-transform: uppercase; color: #8a8580; margin-bottom: 20px;
+    }
+    .swatches {
+      display: flex;
+      gap: 20px;
+    }
+    .swatch-color {
+      width: 88px;
+      height: 88px;
+      border-radius: 14px;
+      border: 1px solid #e5e2dd;
+    }
+    .swatch-name {
+      font-size: 12px;
+      font-weight: 500;
+      margin-top: 10px;
+    }
+    .swatch-hex {
+      font-size: 11px;
+      font-family: 'SF Mono', 'Fira Code', monospace;
+      color: #8a8580;
+      margin-top: 2px;
+    }
+
+    .footer {
+      text-align: center;
+      padding: 40px 20px 80px;
+      font-size: 12px;
+      color: #8a8580;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <div class="header">
+    <p class="label">Brand Exploration</p>
+    <h1>Oonra Logo Concepts</h1>
+    <p>Three mark directions for a modern healthcare infrastructure brand. Each concept uses geometric circular forms to suggest claim flow and systematic processing.</p>
+  </div>
+
+  <!-- ==================== CONCEPT 1 ==================== -->
+  <div class="concept">
+    <p class="concept-label">Concept 1</p>
+    <h2 class="concept-name">The Spiral</h2>
+    <p class="concept-desc">
+      A continuous stroke that spirals inward from the outer edge to the center,
+      forming a natural "O" shape. The spiral represents the claim lifecycle &mdash;
+      submission flowing inward toward resolution. One unbroken path communicates
+      reliability and forward momentum.
+    </p>
+
+    <div class="cards">
+      <!-- Icon on light -->
+      <div class="card">
+        <div class="icon-display">
+          <svg width="120" height="120" viewBox="0 0 64 64" fill="none">
+            <path d="M 54 32 A 22 22 0 1 0 32 54 A 11 11 0 0 1 32 32" stroke="#F97316" stroke-width="6" stroke-linecap="round"/>
+          </svg>
+        </div>
+      </div>
+      <!-- Icon on dark -->
+      <div class="card dark">
+        <div class="icon-display">
+          <svg width="120" height="120" viewBox="0 0 64 64" fill="none">
+            <path d="M 54 32 A 22 22 0 1 0 32 54 A 11 11 0 0 1 32 32" stroke="#F97316" stroke-width="6" stroke-linecap="round"/>
+          </svg>
+        </div>
+      </div>
+      <!-- Wordmark pairing -->
+      <div class="card full">
+        <div class="wordmark-display">
+          <svg width="48" height="48" viewBox="0 0 64 64" fill="none">
+            <path d="M 54 32 A 22 22 0 1 0 32 54 A 11 11 0 0 1 32 32" stroke="#F97316" stroke-width="6" stroke-linecap="round"/>
+          </svg>
+          <span class="wordmark-text light">Oonra</span>
+        </div>
+      </div>
+      <!-- Sizes -->
+      <div class="card full">
+        <div class="sizes-display">
+          <div class="size-item">
+            <svg width="64" height="64" viewBox="0 0 64 64" fill="none">
+              <path d="M 54 32 A 22 22 0 1 0 32 54 A 11 11 0 0 1 32 32" stroke="#F97316" stroke-width="6" stroke-linecap="round"/>
+            </svg>
+            <span class="size-label">64px</span>
+          </div>
+          <div class="size-item">
+            <svg width="32" height="32" viewBox="0 0 64 64" fill="none">
+              <path d="M 54 32 A 22 22 0 1 0 32 54 A 11 11 0 0 1 32 32" stroke="#F97316" stroke-width="6" stroke-linecap="round"/>
+            </svg>
+            <span class="size-label">32px</span>
+          </div>
+          <div class="size-item">
+            <svg width="16" height="16" viewBox="0 0 64 64" fill="none">
+              <path d="M 54 32 A 22 22 0 1 0 32 54 A 11 11 0 0 1 32 32" stroke="#F97316" stroke-width="6" stroke-linecap="round"/>
+            </svg>
+            <span class="size-label">16px (favicon)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="divider"><hr></div>
+
+  <!-- ==================== CONCEPT 2 ==================== -->
+  <div class="concept">
+    <p class="concept-label">Concept 2</p>
+    <h2 class="concept-name">The Tri-Flow</h2>
+    <p class="concept-desc">
+      A circle divided into three equal arc segments with balanced gaps.
+      Each segment represents a phase of the claim workflow &mdash;
+      submit, process, reimburse. The rotational symmetry conveys
+      a system that runs continuously and reliably.
+    </p>
+
+    <div class="cards">
+      <div class="card">
+        <div class="icon-display">
+          <svg width="120" height="120" viewBox="0 0 64 64" fill="none">
+            <circle cx="32" cy="32" r="22" stroke="#F97316" stroke-width="7" stroke-dasharray="31 15" stroke-linecap="round" transform="rotate(-90 32 32)"/>
+          </svg>
+        </div>
+      </div>
+      <div class="card dark">
+        <div class="icon-display">
+          <svg width="120" height="120" viewBox="0 0 64 64" fill="none">
+            <circle cx="32" cy="32" r="22" stroke="#F97316" stroke-width="7" stroke-dasharray="31 15" stroke-linecap="round" transform="rotate(-90 32 32)"/>
+          </svg>
+        </div>
+      </div>
+      <div class="card full">
+        <div class="wordmark-display">
+          <svg width="48" height="48" viewBox="0 0 64 64" fill="none">
+            <circle cx="32" cy="32" r="22" stroke="#F97316" stroke-width="7" stroke-dasharray="31 15" stroke-linecap="round" transform="rotate(-90 32 32)"/>
+          </svg>
+          <span class="wordmark-text light">Oonra</span>
+        </div>
+      </div>
+      <div class="card full">
+        <div class="sizes-display">
+          <div class="size-item">
+            <svg width="64" height="64" viewBox="0 0 64 64" fill="none">
+              <circle cx="32" cy="32" r="22" stroke="#F97316" stroke-width="7" stroke-dasharray="31 15" stroke-linecap="round" transform="rotate(-90 32 32)"/>
+            </svg>
+            <span class="size-label">64px</span>
+          </div>
+          <div class="size-item">
+            <svg width="32" height="32" viewBox="0 0 64 64" fill="none">
+              <circle cx="32" cy="32" r="22" stroke="#F97316" stroke-width="7" stroke-dasharray="31 15" stroke-linecap="round" transform="rotate(-90 32 32)"/>
+            </svg>
+            <span class="size-label">32px</span>
+          </div>
+          <div class="size-item">
+            <svg width="16" height="16" viewBox="0 0 64 64" fill="none">
+              <circle cx="32" cy="32" r="22" stroke="#F97316" stroke-width="7" stroke-dasharray="31 15" stroke-linecap="round" transform="rotate(-90 32 32)"/>
+            </svg>
+            <span class="size-label">16px (favicon)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="divider"><hr></div>
+
+  <!-- ==================== CONCEPT 3 ==================== -->
+  <div class="concept">
+    <p class="concept-label">Concept 3</p>
+    <h2 class="concept-name">The Open Ring</h2>
+    <p class="concept-desc">
+      A bold, nearly-complete circle with a single intentional gap in the
+      upper-right quadrant. The opening suggests a point of entry &mdash;
+      where a claim enters the system. The confident, minimal form
+      communicates trust and infrastructure solidity. The simplest mark
+      of the three, optimized for maximum recognition at any size.
+    </p>
+
+    <div class="cards">
+      <div class="card">
+        <div class="icon-display">
+          <svg width="120" height="120" viewBox="0 0 64 64" fill="none">
+            <path d="M 53 26 A 22 22 0 1 1 43 13" stroke="#F97316" stroke-width="6" stroke-linecap="round"/>
+          </svg>
+        </div>
+      </div>
+      <div class="card dark">
+        <div class="icon-display">
+          <svg width="120" height="120" viewBox="0 0 64 64" fill="none">
+            <path d="M 53 26 A 22 22 0 1 1 43 13" stroke="#F97316" stroke-width="6" stroke-linecap="round"/>
+          </svg>
+        </div>
+      </div>
+      <div class="card full">
+        <div class="wordmark-display">
+          <svg width="48" height="48" viewBox="0 0 64 64" fill="none">
+            <path d="M 53 26 A 22 22 0 1 1 43 13" stroke="#F97316" stroke-width="6" stroke-linecap="round"/>
+          </svg>
+          <span class="wordmark-text light">Oonra</span>
+        </div>
+      </div>
+      <div class="card full">
+        <div class="sizes-display">
+          <div class="size-item">
+            <svg width="64" height="64" viewBox="0 0 64 64" fill="none">
+              <path d="M 53 26 A 22 22 0 1 1 43 13" stroke="#F97316" stroke-width="6" stroke-linecap="round"/>
+            </svg>
+            <span class="size-label">64px</span>
+          </div>
+          <div class="size-item">
+            <svg width="32" height="32" viewBox="0 0 64 64" fill="none">
+              <path d="M 53 26 A 22 22 0 1 1 43 13" stroke="#F97316" stroke-width="6" stroke-linecap="round"/>
+            </svg>
+            <span class="size-label">32px</span>
+          </div>
+          <div class="size-item">
+            <svg width="16" height="16" viewBox="0 0 64 64" fill="none">
+              <path d="M 53 26 A 22 22 0 1 1 43 13" stroke="#F97316" stroke-width="6" stroke-linecap="round"/>
+            </svg>
+            <span class="size-label">16px (favicon)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="divider"><hr></div>
+
+  <!-- ==================== COLOR PALETTE ==================== -->
+  <div class="palette-section">
+    <h3>Suggested Color Palette</h3>
+    <div class="swatches">
+      <div>
+        <div class="swatch-color" style="background: #F97316;"></div>
+        <p class="swatch-name">Primary</p>
+        <p class="swatch-hex">#F97316</p>
+      </div>
+      <div>
+        <div class="swatch-color" style="background: #EA580C;"></div>
+        <p class="swatch-name">Deep Orange</p>
+        <p class="swatch-hex">#EA580C</p>
+      </div>
+      <div>
+        <div class="swatch-color" style="background: #1A1A1A;"></div>
+        <p class="swatch-name">Dark</p>
+        <p class="swatch-hex">#1A1A1A</p>
+      </div>
+      <div>
+        <div class="swatch-color" style="background: #FAF8F5;"></div>
+        <p class="swatch-name">Cream</p>
+        <p class="swatch-hex">#FAF8F5</p>
+      </div>
+      <div>
+        <div class="swatch-color" style="background: #FFFFFF;"></div>
+        <p class="swatch-name">White</p>
+        <p class="swatch-hex">#FFFFFF</p>
+      </div>
+      <div>
+        <div class="swatch-color" style="background: #8A8580;"></div>
+        <p class="swatch-name">Muted</p>
+        <p class="swatch-hex">#8A8580</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>Oonra Brand Exploration &mdash; Prepared for review</p>
+  </div>
+
+</body>
+</html>
