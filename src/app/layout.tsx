@@ -10,7 +10,7 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: "Oonra — Out-of-Network Reimbursement",
   description:
-    "Automate out-of-network insurance reimbursement claims for your clinic.",
+    "Provider tools for estimating out-of-network reimbursement before the visit.",
   icons: {
     icon: "/icon.svg",
   },

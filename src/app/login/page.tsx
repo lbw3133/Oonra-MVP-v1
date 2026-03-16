@@ -29,7 +29,7 @@ export default function LoginPage() {
           Sign in to your account
         </h1>
         <p className="mt-1 text-sm text-muted">
-          Insurance reimbursement, handled for your patients.
+          Provider tools for estimating out-of-network reimbursement before the visit.
         </p>
       </div>
 

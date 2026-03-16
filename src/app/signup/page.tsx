@@ -29,7 +29,7 @@ export default function SignupPage() {
           Create your account
         </h1>
         <p className="mt-1 text-sm text-muted">
-          Help your patients get reimbursed for out-of-network care.
+          Create your provider account to start giving patients clear reimbursement expectations.
         </p>
       </div>
 

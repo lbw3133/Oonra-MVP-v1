@@ -5,21 +5,21 @@ import { OonraLogo } from "@/components/oonra-logo";
 const features = [
   {
     icon: FileText,
-    title: "Submit claims for your patients",
+    title: "Show reimbursement before the visit",
     description:
-      "Generate superbills and CMS-1500 claim packets, then submit them to insurance — so your patients don't have to.",
+      "Estimate likely out-of-network reimbursement so patients can make informed booking decisions.",
   },
   {
     icon: RefreshCw,
-    title: "Track reimbursement progress",
+    title: "Improve estimates over time",
     description:
-      "Follow every claim from submission to patient reimbursement — with denial tracking, appeals, and follow-up reminders.",
+      "Capture real reimbursement outcomes to improve estimate accuracy across payers and procedures.",
   },
   {
     icon: FolderOpen,
-    title: "Remove insurance friction",
+    title: "Reduce booking hesitation",
     description:
-      "Give your patients a clear path to reimbursement. Fewer questions, less paperwork, more patients willing to book.",
+      "Give patients clear expectations upfront so fewer visits are lost to insurance uncertainty.",
   },
 ];
 
@@ -54,12 +54,12 @@ export default function LandingPage() {
       <main className="mx-auto max-w-5xl px-6">
         <section className="pb-20 pt-16 text-center sm:pt-24">
           <h1 className="mx-auto max-w-2xl text-4xl font-bold tracking-tight text-foreground sm:text-5xl">
-            Make out-of-network care{" "}
-            <span className="text-orange-500">affordable again</span>
+            Convert more{" "}
+            <span className="text-orange-500">out-of-network patients</span>
           </h1>
           <p className="mx-auto mt-6 max-w-xl text-lg text-muted">
-            Oonra submits and tracks insurance claims for your patients so they
-            can get reimbursed — without the paperwork.
+            Oonra helps providers estimate likely insurance reimbursement before
+            the visit so patients understand what their care may cost.
           </p>
           <div className="mt-10 flex items-center justify-center gap-4">
             <Link
