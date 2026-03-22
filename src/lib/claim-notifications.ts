@@ -2,6 +2,7 @@ import { createClient } from "@/lib/supabase/server";
 import { createServiceClient } from "@/lib/supabase/service";
 import { sendPatientEmail, type EmailResult } from "@/lib/email";
 import { captureException } from "@/lib/error-reporting";
+import { getAppUrl } from "@/lib/url";
 
 interface TemplateData {
   name: string;
@@ -185,10 +186,7 @@ async function sendProviderNotification(
     return { success: false, error: `Unknown provider event type: ${eventType}` };
   }
 
-  const appUrl = process.env.NEXT_PUBLIC_APP_URL;
-  if (!appUrl) {
-    return { success: false, error: "App URL is not configured." };
-  }
+  const appUrl = getAppUrl();
 
   try {
     const service = createServiceClient();
@@ -308,12 +306,7 @@ async function sendNotification(
     return { success: false, error: "Patient does not have an email address on file." };
   }
 
-  const appUrl = process.env.NEXT_PUBLIC_APP_URL;
-  if (!appUrl) {
-    console.error("[notify] NEXT_PUBLIC_APP_URL is not set — cannot build portal link");
-    return { success: false, error: "App URL is not configured (NEXT_PUBLIC_APP_URL missing)." };
-  }
-
+  const appUrl = getAppUrl();
   const trackingUrl = `${appUrl}/claim/${claim.public_token}`;
   console.log(`[notify] Patient email=${patient.email} portalUrl=${trackingUrl}`);
 

@@ -1,6 +1,7 @@
 "use server";
 
 import { createClient } from "@/lib/supabase/server";
+import { getAppUrl } from "@/lib/url";
 import { redirect } from "next/navigation";
 
 export async function signup(formData: FormData) {
@@ -10,6 +11,7 @@ export async function signup(formData: FormData) {
     email: formData.get("email") as string,
     password: formData.get("password") as string,
     options: {
+      emailRedirectTo: `${getAppUrl()}/auth/callback`,
       data: {
         full_name: formData.get("full_name") as string,
         clinic_name: formData.get("clinic_name") as string,
